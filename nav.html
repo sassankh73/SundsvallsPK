@@ -1,26 +1,26 @@
-<!-- Navigation – inkluderas i varje sida via JavaScript -->
 <header>
-  <nav>
-    <div class="hamburger" id="hamburger">
-      <div></div>
-      <div></div>
-      <div></div>
+  <nav role="navigation" aria-label="Main menu">
+    <div class="hamburger" id="hamburger" aria-label="Menu" tabindex="0">
+      <div></div><div></div><div></div>
     </div>
-    <ul id="nav-list">
-      <li><a href="index.html">Hem</a></li>
-      <li><a href="klubben.html">Klubben</a></li>
-      <li><a href="bli-medlem.html">Bli medlem</a></li>
-      <li><a href="kalender.html">Kalender</a></li>
-      <li><a href="skjutbanor.html">Skjutbanor</a></li>
-      <li><a href="hyra-skjutbana.html">Hyra skjutbana</a></li>
-      <li><a href="reportage.html">Reportage</a></li>
-      <li><a href="nyheter.html">Nyheter</a></li>
-      <li><a href="mina-sidor.html">Mina sidor</a></li>
-      <li><a href="ansokan-foreningsintyg.html">Ansökan föreningsintyg</a></li>
-      <li><a href="verksamhet.html">Verksamhet</a></li>
-      <li><a href="kurser.html">Kurser</a></li>
-      <li><a href="event.html">Event</a></li>
-      <li><a href="kontakt.html">Kontakt</a></li>
+    <ul id="nav-list" class="nav-list" role="menubar">
+      <li class="nav-item has-dropdown" aria-haspopup="true" aria-expanded="false">
+        <a href="klubben.html">Klubben</a>
+        <ul class="dropdown" role="menu">
+          <li><a href="bli-medlem.html">Bli medlem</a></li>
+          <li><a href="kalender.html">Kalender</a></li>
+          <li><a href="skjutbanor.html">Skjutbanor</a></li>
+          <li><a href="hyra-skjutbana.html">Hyra skjutbana</a></li>
+          <li><a href="reportage.html">Reportage</a></li>
+          <li><a href="nyheter.html">Nyheter</a></li>
+          <li><a href="mina-sidor.html">Mina sidor</a></li>
+          <li><a href="ansokan-foreningsintyg.html">Ansökan föreningsintyg</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a href="verksamhet.html">Verksamhet</a></li>
+      <li class="nav-item"><a href="kurser.html">Kurs</a></li>
+      <li class="nav-item"><a href="event.html">Event</a></li>
+      <li class="nav-item"><a href="kontakt.html">Kontakt</a></li>
     </ul>
   </nav>
 </header>
