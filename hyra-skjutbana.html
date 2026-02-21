@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sundsvalls PK – Hyra skjutbana</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation laddas dynamiskt av js/main.js -->
+  <main>
+    <section>
+      <h1>Hyra skjutbana</h1>
+      <p>Fyll i formuläret för att reservera en skjutbana. Detta är en demo‑formulär utan backend.</p>
+
+      <form action="#" method="post">
+        <label for="namn">Fullständigt namn *</label>
+        <input type="text" id="namn" name="fullstandigt_namn" required>
+
+        <label for="email">E‑postadress *</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="telefon">Telefonnummer *</label>
+        <input type="tel" id="telefon" name="telefonnummer" required>
+
+        <label for="bana">Välj bana *</label>
+        <select id="bana" name="bana" required>
+          <option value="">-- Välj en bana --</option>
+          <option value="inomhus1">Inomhus 1 (25 m)</option>
+          <option value="inomhus2">Inomhus 2 (15 m)</option>
+          <option value="utomhus">Utomhus (50 m)</option>
+        </select>
+
+        <label for="datum">Datum *</label>
+        <input type="date" id="datum" name="datum" required>
+
+        <label for="tid">Tid *</label>
+        <input type="time" id="tid" name="tid" required>
+
+        <button type="submit">Skicka förfrågan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sundsvalls PK – Shooting Club</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/form-validation.js"></script>
+</body>
+</html>
