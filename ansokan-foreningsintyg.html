@@ -3,41 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sundsvalls PK – Ansökan om föreningsintyg</title>
-  <link rel="stylesheet" href="css/style.css">
+  <title>Ansökan om föreningsintyg – Sundsvalls PK</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Navigation – inkluderas i varje sida via JavaScript -->
-<header>
-  <nav>
-    <div class="hamburger" id="hamburger">
-      <div></div>
-      <div></div>
-      <div></div>
-    </div>
-    <ul id="nav-list">
-      <li><a href="index.html">Hem</a></li>
-      <li><a href="klubben.html">Klubben</a></li>
-      <li><a href="bli-medlem.html">Bli medlem</a></li>
-      <li><a href="kalender.html">Kalender</a></li>
-      <li><a href="skjutbanor.html">Skjutbanor</a></li>
-      <li><a href="hyra-skjutbana.html">Hyra skjutbana</a></li>
-      <li><a href="reportage.html">Reportage</a></li>
-      <li><a href="nyheter.html">Nyheter</a></li>
-      <li><a href="mina-sidor.html">Mina sidor</a></li>
-      <li><a href="ansokan-foreningsintyg.html">Ansökan föreningsintyg</a></li>
-      <li><a href="verksamhet.html">Verksamhet</a></li>
-      <li><a href="kurser.html">Kurser</a></li>
-      <li><a href="event.html">Event</a></li>
-      <li><a href="kontakt.html">Kontakt</a></li>
-    </ul>
-  </nav>
-</header>
+  <header>
+    <script>
+      fetch('nav.html')
+        .then(response => response.text())
+        .then(html => {
+          document.querySelector('header').innerHTML = html;
+        });
+    </script>
+  </header>
+
   <main>
     <section>
       <h1>Ansökan om föreningsintyg</h1>
-      <p>Formulär för att ansöka om intyg från föreningen.</p>
+      <p>Information och formulär för att ansöka om intyg.</p>
     </section>
   </main>
 
@@ -45,6 +29,6 @@
     <p>&copy; 2026 Sundsvalls PK – Shooting Club</p>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>

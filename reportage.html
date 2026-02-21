@@ -3,46 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sundsvalls PK – Reportage</title>
-  <link rel="stylesheet" href="css/style.css">
+  <title>Reportage – Sundsvalls PK</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Navigation – inkluderas i varje sida via JavaScript -->
-<header>
-  <nav>
-    <div class="hamburger" id="hamburger">
-      <div></div>
-      <div></div>
-      <div></div>
-    </div>
-    <ul id="nav-list">
-      <li><a href="index.html">Hem</a></li>
-      <li><a href="klubben.html">Klubben</a></li>
-      <li><a href="bli-medlem.html">Bli medlem</a></li>
-      <li><a href="kalender.html">Kalender</a></li>
-      <li><a href="skjutbanor.html">Skjutbanor</a></li>
-      <li><a href="hyra-skjutbana.html">Hyra skjutbana</a></li>
-      <li><a href="reportage.html">Reportage</a></li>
-      <li><a href="nyheter.html">Nyheter</a></li>
-      <li><a href="mina-sidor.html">Mina sidor</a></li>
-      <li><a href="ansokan-foreningsintyg.html">Ansökan föreningsintyg</a></li>
-      <li><a href="verksamhet.html">Verksamhet</a></li>
-      <li><a href="kurser.html">Kurser</a></li>
-      <li><a href="event.html">Event</a></li>
-      <li><a href="kontakt.html">Kontakt</a></li>
-    </ul>
-  </nav>
-</header>
+  <header>
+    <script>
+      fetch('nav.html')
+        .then(response => response.text())
+        .then(html => {
+          document.querySelector('header').innerHTML = html;
+        });
+    </script>
+  </header>
+
   <main>
     <section>
-      <h1>Reportage och bilder</h1>
-      <p>Här visas några bilder från våra träningspass och tävlingar. (Placeholder‑bilder)</p>
-      <div class="gallery">
-        <img src="assets/placeholder1.jpg" alt="Träningspass" style="max-width:100%;height:auto;">
-        <img src="assets/placeholder2.jpg" alt="Tävling" style="max-width:100%;height:auto;">
-        <img src="assets/placeholder3.jpg" alt="Skjutbana" style="max-width:100%;height:auto;">
-      </div>
+      <h1>Reportage</h1>
+      <p>Här visas bilder och berättelser från våra aktiviteter.</p>
     </section>
   </main>
 
@@ -50,6 +29,6 @@
     <p>&copy; 2026 Sundsvalls PK – Shooting Club</p>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
